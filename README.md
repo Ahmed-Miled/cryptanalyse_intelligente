@@ -1,5 +1,9 @@
-# 🔐 Cryptanalyse Intelligente Automatique (P1-C1)
 
+## 🏆 Participant gagnant en Nuit de l'Info
+Membre de l'équipe C++ / zgougou 
+---
+---
+# 🔐 Cryptanalyse Intelligente Automatique (P1-C1) 
 ## 📚 Contexte académique
 Ce projet s’inscrit dans le cadre du **Mini-Projet 1 : Breaking the Code**  
 Option **P1-C1 : Cryptanalyse intelligente automatique**.
